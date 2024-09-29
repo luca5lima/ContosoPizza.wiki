@@ -19,14 +19,3 @@
 <p>Nesse módulo, você vai criar um novo aplicativo da API Web usando ASP.NET Core e executá-lo e testá-lo na linha de comando. Em seguida, você vai adicionar um armazenamento de dados e um novo controlador de API. Por fim, você vai implementar e testar os métodos de API para criar, ler, atualizar e excluir pizzas do armazenamento de dados.</p>
 <h2 id="whats-the-main-goal">Qual é a meta principal?</h2>
 <p>Ao final desta sessão, você será capaz de criar novos aplicativos de API Web usando o ASP.NET Core e aprenderá como criar controladores de API que implementam a lógica CRUD básica.</p>
-
-		<div id="next-section" class="modular-content-container is-hidden-portrait"><div><hr class="hr"><div><!---->
-		<h2 class="title is-4 margin-top-none"><!---->Todas as unidades concluídas:<!----></h2>
-		<p>
-			<a class="button button-primary button-filled" href="/training/modules/build-web-api-aspnet-core/9-summary/#completion" data-bi-name="unlock-achievement" target="">
-				<span><!---->Módulo completo<!----></span>
-				
-			</a>
-		</p>
-	<!----></div></div></div>
-	</div>
