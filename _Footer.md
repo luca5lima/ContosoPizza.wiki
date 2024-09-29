@@ -1,4 +1,4 @@
-<h1 class="margin-right-xxl-desktop">Introdução</h1>
+# Introdução
 <p>Este módulo explora a criação de um serviço RESTful multiplataforma usando controladores da API Web do ASP.NET Core com .NET e C#.</p>
 <p>Esse módulo usa a <a href="/pt-br/dotnet/core/tools/" data-linktype="absolute-path">Interface de linha de comando (CLI) do .NET</a> e o <a href="https://code.visualstudio.com" data-linktype="external">Visual Studio Code</a> para desenvolvimento local. Depois de concluir este módulo, você poderá aplicar seus conceitos usando um ambiente de desenvolvimento como o Visual Studio (Windows). Você também pode aplicar os conceitos ao desenvolvimento contínuo por meio do Visual Studio Code (Windows, Linux e macOS).</p>
 
