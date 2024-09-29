@@ -1,8 +1,5 @@
-<div id="unit-inner-section" class="section is-uniform position-relative">
-		<h1 class="margin-right-xxl-desktop">Introdução</h1>
-		<div data-progress-uid="learn.build-web-api-net-core.1-introduction" class="xp-tag position-absolute top-0 right-0 margin-top-xs margin-top-sm-tablet margin-top-lg-desktop margin-top-xs-interactive margin-right-sm margin-right-lg-tablet margin-right-sm-interactive is-complete">
-		</div>
-			<p>Este módulo explora a criação de um serviço RESTful multiplataforma usando controladores da API Web do ASP.NET Core com .NET e C#.</p>
+<h1 class="margin-right-xxl-desktop">Introdução</h1>
+<p>Este módulo explora a criação de um serviço RESTful multiplataforma usando controladores da API Web do ASP.NET Core com .NET e C#.</p>
 <p>Esse módulo usa a <a href="/pt-br/dotnet/core/tools/" data-linktype="absolute-path">Interface de linha de comando (CLI) do .NET</a> e o <a href="https://code.visualstudio.com" data-linktype="external">Visual Studio Code</a> para desenvolvimento local. Depois de concluir este módulo, você poderá aplicar seus conceitos usando um ambiente de desenvolvimento como o Visual Studio (Windows). Você também pode aplicar os conceitos ao desenvolvimento contínuo por meio do Visual Studio Code (Windows, Linux e macOS).</p>
 
 <h2>Cenário de exemplo</h2>
